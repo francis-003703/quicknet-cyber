@@ -1,0 +1,6 @@
+{
+  "name": "QuickNet Cyber Digital Services",
+  "description": "Complete Cyber Cafe, Digital Services, Client Project Management, Lead Tracking, POS, M-PESA PayBill Billing and Business Management Platform in Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1166 @@
+# QUICKNET CYBER DIGITAL SERVICES
+## Complete Cyber Café, Digital Services, POS, Billing, Payment and Business Management Platform
+
+### PROJECT DESCRIPTION
+
+Develop a complete, professional, secure, and fully functional digital services management platform for **QuickNet Cyber Digital Services**, a Kenyan cyber café and digital solutions business.
+
+The platform must operate as a complete business management system, supporting online customers, walk-in customers, staff, administrators, digital services, task management, M-PESA payments, receipt generation, refunds, inventory, finances, customer support, and business reporting.
+
+The system must be a real working application with a functional backend, database, payment verification, file management, customer dashboards, staff dashboards, and administrator controls.
+
+Do not create a static website, non-functional dashboard, or demonstration-only interface.
+
+## 1. BUSINESS PROFILE
+
+Configure the business with the following details:
+
+- Business Name: QuickNet Cyber Digital Services
+- Tagline: Complete Digital Solutions
+- Country: Kenya
+- Primary Currency: Kenyan Shillings (KES)
+- Payment Method: M-PESA PayBill
+- PayBill Number: 714777
+- Account Number: 440200196866
+
+Allow the administrator to configure:
+
+- Business logo
+- Business contacts
+- Business location
+- Email address
+- Website address
+- Business registration details
+- Receipt information
+- Payment instructions
+- Business working hours
+- Business holidays
+- Service prices
+- Refund policy
+
+Use the QuickNet branding consistently throughout the platform.
+
+---
+
+# 2. USER REGISTRATION AND ACCOUNT MANAGEMENT
+
+Create a secure customer registration and authentication system.
+
+Customers should be able to register using:
+
+- Full name
+- Phone number
+- Email address
+- Password
+
+Include:
+
+- Secure login
+- Password recovery
+- Account verification
+- Profile editing
+- Password changes
+- Customer account history
+- Customer order history
+- Customer payment history
+- Customer receipt history
+- Customer refund history
+
+Allow selected services to be purchased by walk-in customers without requiring an online account.
+
+Create separate user roles:
+
+1. Super Administrator
+2. Administrator
+3. Manager
+4. Staff
+5. Customer
+
+Implement role-based access control so each user can access only the features permitted by their role.
+
+---
+
+# 3. COMPLETE DIGITAL SERVICES CATALOGUE
+
+Create a comprehensive service catalogue containing all major cyber café and digital services.
+
+Each service must have:
+
+- Service name
+- Category
+- Description
+- Service image or icon
+- Price
+- Minimum price
+- Maximum price
+- Pricing method
+- Estimated completion period
+- Required documents
+- Customer instructions
+- Service availability
+- Assigned staff
+- Service status
+
+The administrator must be able to add unlimited services and tasks.
+
+## A. Document and Office Services
+
+Include:
+
+- Document typing
+- CV writing
+- CV editing
+- Cover letter writing
+- Application letter writing
+- Business letter writing
+- Report typing
+- Report formatting
+- Proposal formatting
+- Document proofreading
+- Microsoft Word formatting
+- Excel data entry
+- Spreadsheet preparation
+- PowerPoint presentation preparation
+- Table of contents creation
+- PDF conversion
+- PDF merging
+- PDF splitting
+- PDF compression
+- PDF editing
+- Document scanning
+- Document printing
+- Photocopying
+- Lamination
+- Binding
+
+Suggested prices:
+
+| Service | Price Range |
+|---|---:|
+| Document typing | KES 10–50 per page |
+| CV writing | KES 300–1,500 |
+| CV editing | KES 150–800 |
+| Cover letter | KES 100–500 |
+| Application letter | KES 100–500 |
+| PDF conversion | KES 20–200 |
+| Document formatting | KES 100–1,000 |
+| PowerPoint presentation | KES 300–2,000 |
+| Scanning | KES 10–50 per page |
+| Printing | KES 5–50 per page |
+| Photocopying | KES 2–20 per page |
+| Lamination | KES 20–150 |
+| Binding | KES 50–300 |
+
+## B. Government and Online Application Services
+
+Include:
+
+- KRA PIN registration assistance
+- KRA PIN retrieval
+- KRA PIN status checking
+- iTax account assistance
+- Tax return filing assistance
+- Nil returns assistance
+- Employment income returns assistance
+- eTIMS registration assistance
+- eTIMS transmission assistance
+- KRA payment assistance
+- KRA payment status checking
+- HELB portal assistance
+- HELB application assistance
+- Student loan application assistance
+- KUCCPS application assistance
+- College applications
+- University applications
+- Government portal registration assistance
+- Certificate application assistance
+- Online appointment booking
+- Job application assistance
+- Online form filling
+- Account recovery assistance
+
+Suggested prices:
+
+| Service | Price Range |
+|---|---:|
+| KRA PIN assistance | KES 100–300 |
+| Nil returns assistance | KES 100–300 |
+| Tax return filing assistance | KES 200–1,000 |
+| eTIMS assistance | KES 200–1,000 |
+| HELB application assistance | KES 100–500 |
+| KUCCPS application assistance | KES 200–800 |
+| Online form filling | KES 50–500 |
+| Job application assistance | KES 100–500 |
+| Portal registration assistance | KES 100–500 |
+
+Government charges must be displayed separately from QuickNet service charges.
+
+The system must never claim to be an official government platform unless formally authorized.
+
+## C. Internet and Cyber Café Services
+
+Include:
+
+- Internet browsing
+- Computer usage
+- Internet access by time
+- Computer access by time
+- Online research
+- Email creation
+- Email assistance
+- Email printing
+- Online downloads
+- File uploads
+- Online application assistance
+- Online meetings assistance
+- Wi-Fi access vouchers
+- Internet usage billing
+- Computer session billing
+
+Suggested prices:
+
+| Service | Price Range |
+|---|---:|
+| Computer usage | KES 10–50 per 15 minutes |
+| Internet browsing | KES 20–100 per hour |
+| Email creation | KES 50–200 |
+| Online research | KES 100–1,000 |
+| File download | KES 10–100 |
+| Online application assistance | KES 100–500 |
+
+## D. Graphic Design and Creative Services
+
+Include:
+
+- Poster design
+- Flyer design
+- Business card design
+- Logo design
+- Banner design
+- Invitation card design
+- Church poster design
+- Event poster design
+- Menu design
+- Certificate design
+- Photo editing
+- Background removal
+- Image enhancement
+- ID photo preparation
+- Social media graphics
+- Product advertising graphics
+- Business branding
+- Document cover design
+
+Suggested prices:
+
+| Service | Price Range |
+|---|---:|
+| Poster design | KES 300–2,000 |
+| Flyer design | KES 200–1,500 |
+| Business card design | KES 300–1,000 |
+| Logo design | KES 500–5,000 |
+| Banner design | KES 500–3,000 |
+| Invitation card | KES 200–1,000 |
+| Photo editing | KES 50–500 |
+| Image enhancement | KES 100–800 |
+| ID photo preparation | KES 50–300 |
+
+## E. Academic and Educational Services
+
+Include:
+
+- Assignment typing
+- Assignment formatting
+- Research document formatting
+- Project formatting
+- Thesis formatting
+- Dissertation formatting
+- Academic presentation preparation
+- Revision notes formatting
+- Study guide preparation
+- Question paper formatting
+- Exam printing
+- Educational document conversion
+- Academic proofreading
+
+Suggested prices:
+
+| Service | Price Range |
+|---|---:|
+| Assignment typing | KES 10–50 per page |
+| Project formatting | KES 300–2,000 |
+| Thesis formatting | KES 1,000–5,000 |
+| Presentation preparation | KES 300–2,000 |
+| Proofreading | KES 100–1,000 |
+
+Support legitimate academic formatting, proofreading, and learning assistance.
+
+## F. Business and Professional Services
+
+Include:
+
+- Business plan formatting
+- Company profile preparation
+- Business proposal formatting
+- Invoice creation
+- Receipt creation
+- Quotation preparation
+- Financial report formatting
+- Business letter preparation
+- Spreadsheet preparation
+- Data entry
+- Stock records preparation
+- Simple bookkeeping assistance
+- Business document scanning
+- Business document archiving
+
+Suggested prices:
+
+| Service | Price Range |
+|---|---:|
+| Business profile | KES 500–3,000 |
+| Business plan formatting | KES 500–3,000 |
+| Invoice template | KES 200–1,000 |
+| Quotation preparation | KES 100–500 |
+| Data entry | KES 100–1,000 |
+| Spreadsheet preparation | KES 200–2,000 |
+
+All suggested prices must be editable by the administrator.
+
+---
+
+# 4. SERVICE PRICING AND PAYMENT RANGE SYSTEM
+
+Create a flexible pricing engine supporting:
+
+- Fixed price
+- Price per page
+- Price per word
+- Price per hour
+- Price per minute
+- Price per item
+- Price per task
+- Price per quantity
+- Minimum price
+- Maximum price
+- Custom quotation
+- Urgent service surcharge
+- Discounts
+- Additional service charges
+- Deposit payments
+- Balance payments
+
+When customers select a service, display the price range clearly.
+
+For example:
+
+CV Writing: KES 300–1,500
+
+For variable-price services, allow customers to submit a task for quotation.
+
+The administrator must be able to review the task, set the final price, and send a quotation to the customer.
+
+Customers must approve the quotation before proceeding with payment.
+
+Create a price calculator where customers can select a service, enter the quantity or number of pages, choose normal or urgent delivery, and view the estimated total cost.
+
+---
+
+# 5. TASK MANAGEMENT SYSTEM
+
+Create a complete task management system.
+
+Every service request must generate a unique task number.
+
+Example:
+
+QN-2026-00001
+
+Each task must contain:
+
+- Task number
+- Customer details
+- Service category
+- Task description
+- Uploaded documents
+- Assigned staff member
+- Quoted price
+- Amount paid
+- Balance due
+- Payment status
+- Task priority
+- Date created
+- Deadline
+- Estimated completion time
+- Actual completion time
+- Task progress
+- Customer instructions
+- Staff notes
+- Delivery files
+
+Task statuses:
+
+1. New Request
+2. Awaiting Quotation
+3. Quotation Sent
+4. Awaiting Payment
+5. Payment Verification
+6. Paid
+7. In Progress
+8. Awaiting Customer Information
+9. Under Review
+10. Ready for Collection
+11. Completed
+12. Cancelled
+13. Refund Requested
+14. Refunded
+
+Allow staff to:
+
+- Accept assigned tasks
+- Update task progress
+- Upload completed files
+- Add internal notes
+- Communicate with customers
+- Record service completion
+
+Allow administrators to assign tasks, set deadlines, reassign staff, and monitor staff performance.
+
+---
+
+# 6. BUSINESS WORKING HOURS AND SERVICE DELIVERY PERIODS
+
+Create a complete business working-hours management system.
+
+Allow administrators to configure:
+
+- Opening time
+- Closing time
+- Working days
+- Lunch breaks
+- Public holidays
+- Special working days
+- Temporary closures
+- Emergency closures
+- Staff working schedules
+- Service-specific working periods
+
+Display business working hours on the homepage and customer dashboard.
+
+Use the following as editable sample hours:
+
+Monday–Saturday: 8:00 AM–8:00 PM
+
+Sunday: 9:00 AM–5:00 PM
+
+## Service Working Periods
+
+Configure estimated completion periods for each service.
+
+| Service | Estimated Period |
+|---|---|
+| Printing | 5–30 minutes |
+| Scanning | 5–30 minutes |
+| CV editing | 1–4 working hours |
+| CV writing | 2–8 working hours |
+| Poster design | 1–2 working days |
+| Business profile | 1–3 working days |
+| Online application | 30 minutes–2 working hours |
+| Document formatting | 1–8 working hours |
+
+The administrator must be able to change these periods.
+
+The system must calculate estimated completion times using actual business working hours.
+
+If a task is submitted after closing time, its working period must begin at the next opening time.
+
+Do not count closed days, weekends, holidays, or lunch breaks unless configured otherwise.
+
+Display:
+
+- Estimated completion date
+- Estimated completion time
+- Remaining working time
+- Task deadline
+- Whether a task is overdue
+
+Allow urgent services with an additional configurable charge.
+
+---
+
+# 7. M-PESA PAYBILL PAYMENT SYSTEM
+
+Integrate M-PESA PayBill payments using the following details:
+
+PayBill Number: 714777
+
+Account Number: 440200196866
+
+Currency: KES
+
+Customers must be able to pay using this process:
+
+1. Select a service.
+2. Submit a task.
+3. Receive a quotation or fixed price.
+4. Confirm the order.
+5. View M-PESA payment instructions.
+6. Pay through M-PESA PayBill.
+7. Submit the M-PESA transaction code or confirmation SMS.
+8. Wait for payment verification.
+9. Receive payment confirmation.
+10. Begin service processing.
+
+Display these payment instructions:
+
+- Open M-PESA.
+- Select Lipa na M-PESA.
+- Select PayBill.
+- Enter Business Number: 714777.
+- Enter Account Number: 440200196866.
+- Enter the amount.
+- Enter the M-PESA PIN and complete the payment.
+
+Allow customers to pay:
+
+- Full amount
+- Approved deposit
+- Partial amount
+- Outstanding balance
+
+## M-PESA Payment Confirmation
+
+Create a payment confirmation page where customers can:
+
+- Paste their complete M-PESA confirmation SMS.
+- Enter the M-PESA transaction code.
+- Enter the amount paid.
+- Enter their phone number.
+- Enter their order number.
+
+The system should attempt to extract:
+
+- Transaction code
+- Transaction amount
+- Transaction date
+- Transaction time
+- PayBill number
+- Account number
+- Sender phone number
+
+## Payment Verification
+
+Implement official M-PESA Daraja integration or verification against genuine M-PESA transaction records.
+
+The system must:
+
+- Verify the transaction code.
+- Verify the amount.
+- Verify the PayBill number.
+- Verify the account number.
+- Check transaction duplication.
+- Prevent double payment confirmation.
+- Match payments to the correct order.
+- Record verified transactions.
+
+If automatic verification is unavailable, send the payment to the administrator for manual approval.
+
+Never mark a payment as confirmed based only on a customer-submitted SMS or transaction code.
+
+Never request or store the customer's M-PESA PIN.
+
+---
+
+# 8. RECEIPT GENERATION AND DOWNLOAD SYSTEM
+
+Create a professional receipt system.
+
+Generate a receipt automatically after a payment has been verified.
+
+Each receipt must contain:
+
+- QuickNet Cyber Digital Services logo
+- Business name
+- Business contacts
+- Receipt number
+- Order number
+- Task number
+- Customer name
+- Customer phone number
+- Service description
+- Quantity
+- Unit price
+- Total amount
+- Amount paid
+- Balance due
+- M-PESA transaction code
+- Payment method
+- Payment date and time
+- Receipt generation date
+- Payment status
+
+## Receipt Features
+
+Allow customers and administrators to:
+
+- Download receipts as PDF.
+- Print receipts.
+- View receipts online.
+- Re-download previous receipts.
+- Search receipts by receipt number.
+- Search receipts by M-PESA transaction code.
+- View payment history.
+- Download receipts for individual payments.
+
+Create a receipt history section in the customer dashboard.
+
+Support:
+
+- A4 receipt format
+- Compact thermal printer receipts
+- Business-branded receipt templates
+
+Receipts must have unique numbers.
+
+Do not generate a paid receipt before payment verification.
+
+For partial payments, generate a receipt showing the amount paid and the outstanding balance.
+
+---
+
+# 9. REFUND POLICY AND REFUND MANAGEMENT SYSTEM
+
+Implement a complete refund management system.
+
+The system must allow customers to request refunds for eligible payments and allow administrators to review, approve, reject, and process refund requests.
+
+## A. Refund Processing Fee
+
+Apply a **10% refund processing fee** to approved refunds.
+
+The customer receives 90% of the approved refundable amount.
+
+Example:
+
+| Description | Amount |
+|---|---:|
+| Original payment | KES 1,000 |
+| Refund processing fee (10%) | KES 100 |
+| Net refund amount | KES 900 |
+
+For partial refunds, calculate the 10% processing fee based on the approved refund amount.
+
+The system must automatically calculate and display:
+
+- Original payment
+- Approved refundable amount
+- Processing fee
+- Net refund amount
+
+Allow the administrator to configure eligible exceptions.
+
+## B. Refund Processing Timeline
+
+Implement the following refund timeline:
+
+### Stage 1: Refund Processing — Within 24 Hours
+
+Once a refund request has been approved, QuickNet Cyber Digital Services must process the refund within 24 hours.
+
+During this period, the system must:
+
+- Review the refund request.
+- Confirm the original payment.
+- Verify the customer's payment details.
+- Calculate the processing fee.
+- Calculate the final refund amount.
+- Approve and initiate the refund.
+
+### Stage 2: Refund Deposit — Additional 12 Hours
+
+After the refund has been processed and initiated, allow an additional period of up to 12 hours for the refund amount to be deposited into the customer's M-PESA account or original payment method.
+
+The expected refund timeline is:
+
+- Up to 24 hours for processing.
+- Up to an additional 12 hours for deposit.
+- Expected total: up to 36 hours after refund approval.
+
+The system must clearly distinguish between the processing period and the deposit period.
+
+Display refund deadlines and notify administrators of overdue refunds.
+
+The refund timeline is subject to payment provider processing and applicable circumstances.
+
+## C. Refund Eligibility
+
+Allow refund requests for:
+
+- Duplicate payments
+- Incorrect payments
+- Service cancellation before work begins
+- Service not delivered
+- Approved service delivery failure
+- Incorrect service charges
+- Other cases approved by the administrator
+
+For completed or partially completed services, allow the administrator to assess the refundable amount based on work performed and the applicable refund policy.
+
+## D. Refund Request Form
+
+Create a refund request form containing:
+
+- Customer name
+- Order number
+- Receipt number
+- M-PESA transaction code
+- Original amount paid
+- Refund amount requested
+- Refund reason
+- Supporting documents
+- Customer M-PESA phone number
+
+Before submission, display:
+
+- Requested refund amount
+- Approved refundable amount, where determined
+- 10% processing fee
+- Net refund amount
+- Refund processing period
+- Expected deposit period
+
+Require the customer to acknowledge the refund terms.
+
+## E. Refund Statuses
+
+Create the following refund statuses:
+
+1. Refund Requested
+2. Under Review
+3. Approved
+4. Rejected
+5. Processing
+6. Refund Initiated
+7. Awaiting Deposit
+8. Refund Completed
+9. Refund Failed
+
+Customers must be able to track refund progress from their dashboard.
+
+## F. Refund Administrator Dashboard
+
+Allow administrators to:
+
+- View refund requests
+- Review original payment records
+- Approve or reject requests
+- Enter the approved refund amount
+- Calculate the 10% processing fee
+- Initiate refunds
+- Record refund transaction references
+- Update refund statuses
+- View overdue refunds
+- Generate refund reports
+
+Maintain a complete refund audit trail.
+
+## G. Refund Notifications
+
+Notify customers when:
+
+- A refund request is received
+- A refund is approved
+- A refund is rejected
+- The processing fee is calculated
+- The refund is initiated
+- The refund is deposited
+- A refund fails
+
+## H. Refund Receipt
+
+Generate a downloadable refund receipt showing:
+
+- Original receipt number
+- Refund reference number
+- Original payment amount
+- Approved refund amount
+- Processing fee
+- Net refund amount
+- Refund method
+- Refund transaction reference
+- Refund processing date
+- Refund completion date
+- Refund status
+
+Allow customers to download refund receipts as PDF.
+
+## I. Refund Policy Display
+
+Display the following policy on the website, payment page, and refund request page:
+
+“Refunds approved by QuickNet Cyber Digital Services are subject to a 10% processing fee. Approved refunds are processed within 24 hours, followed by an additional period of up to 12 hours for the refund amount to be deposited into the customer's payment account. The expected total refund timeline is up to 36 hours after approval, subject to payment provider processing and applicable circumstances.”
+
+Do not mark a refund as completed until the refund transaction has been confirmed or verified.
+
+---
+
+# 10. CUSTOMER DASHBOARD
+
+Create a complete customer dashboard containing:
+
+- Customer profile
+- Service catalogue
+- New task submission
+- My tasks
+- My quotations
+- Payment history
+- Receipt downloads
+- Task progress tracking
+- File uploads
+- File downloads
+- Customer notifications
+- Support requests
+- Refund requests
+- Refund tracking
+- Refund receipt downloads
+- Outstanding balances
+
+Customers must be able to track the exact status of every task and payment.
+
+---
+
+# 11. STAFF AND ADMINISTRATOR DASHBOARDS
+
+## Staff Dashboard
+
+Staff should be able to:
+
+- View assigned tasks
+- Accept or reject assignments according to permissions
+- Update task progress
+- Upload completed files
+- Add internal notes
+- Communicate with customers
+- Record service completion
+- View daily workload
+- View task deadlines
+
+## Administrator Dashboard
+
+Administrators must have full control over:
+
+- Services
+- Tasks
+- Customers
+- Staff
+- Prices
+- Payments
+- Receipts
+- Refunds
+- Business hours
+- Working periods
+- Stock
+- Finances
+- Reports
+- Discounts
+- Business settings
+
+Display dashboard statistics:
+
+- Today's revenue
+- Total sales
+- Pending payments
+- Confirmed payments
+- Outstanding balances
+- Active tasks
+- Completed tasks
+- Pending quotations
+- Staff workload
+- Daily expenses
+- Net profit
+- Pending refunds
+- Completed refunds
+
+---
+
+# 12. CYBER CAFÉ POS AND WALK-IN CUSTOMER MANAGEMENT
+
+Create a Point of Sale system for walk-in customers.
+
+Allow staff to sell:
+
+- Printing
+- Photocopying
+- Scanning
+- Internet usage
+- Computer time
+- Typing
+- Binding
+- Lamination
+- Stationery
+- Other digital services
+
+The POS must support:
+
+- Quick service selection
+- Quantity entry
+- Automatic price calculation
+- Discounts
+- Cash payments
+- M-PESA payments
+- Split payments
+- Receipt printing
+- Receipt PDF download
+- Customer account selection
+- Walk-in customer checkout
+
+Allow administrators to configure default prices for frequently used services.
+
+---
+
+# 13. STOCK AND INVENTORY MANAGEMENT
+
+Create a stock management system for cyber café consumables and shop products.
+
+Include:
+
+- Printing paper
+- Photocopy paper
+- Toner
+- Ink
+- Binding materials
+- Laminating pouches
+- USB drives
+- Stationery
+- Other shop products
+
+Features:
+
+- Stock entry
+- Stock deduction
+- Stock adjustment
+- Supplier management
+- Purchase records
+- Low-stock alerts
+- Stock valuation
+- Stock movement history
+- Product sales
+- Profit per product
+
+Automatically deduct stock when products are sold or stock-consuming services are completed.
+
+---
+
+# 14. FINANCIAL MANAGEMENT
+
+Create a complete business finance module.
+
+Include:
+
+- Daily sales
+- Monthly sales
+- Service revenue
+- Product revenue
+- M-PESA revenue
+- Cash revenue
+- Business expenses
+- Supplier payments
+- Staff payments
+- Refunds
+- Outstanding balances
+- Profit and loss reports
+- Cash flow reports
+
+Allow administrators to record expenses such as:
+
+- Electricity
+- Internet
+- Rent
+- Printing materials
+- Repairs
+- Staff salaries
+- Transport
+- Other business expenses
+
+Calculate:
+
+Total Revenue = Confirmed Sales
+
+Gross Profit = Revenue − Direct Costs
+
+Net Profit = Revenue − Total Expenses
+
+Exclude pending payments from confirmed revenue.
+
+Record refund processing fees separately from actual refunds for accurate financial reporting.
+
+---
+
+# 15. CUSTOMER SUPPORT AND COMMUNICATION
+
+Create a customer support system.
+
+Customers must be able to:
+
+- Submit enquiries
+- Ask about service prices
+- Request quotations
+- Report payment problems
+- Request task updates
+- Submit complaints
+- Request refunds
+- Upload supporting documents
+
+Support in-platform messaging and configurable contact options.
+
+Maintain communication history attached to each task and customer account.
+
+---
+
+# 16. REPORTS AND BUSINESS ANALYTICS
+
+Generate reports for:
+
+- Daily sales
+- Weekly sales
+- Monthly sales
+- Annual sales
+- Service performance
+- Task completion
+- Customer activity
+- Payment transactions
+- M-PESA reconciliation
+- Staff productivity
+- Stock movement
+- Business expenses
+- Profit and loss
+- Refund requests
+- Refund processing fees
+- Refund payments
+- Outstanding balances
+
+Allow reports to be exported as:
+
+- PDF
+- Excel
+- CSV
+
+---
+
+# 17. NOTIFICATIONS AND AUTOMATION
+
+Create a notification system for:
+
+- New customer registration
+- New service request
+- Quotation sent
+- Payment submitted
+- Payment confirmed
+- Payment rejected
+- Task assigned
+- Task progress updated
+- Task completed
+- Receipt generated
+- Refund requested
+- Refund approved
+- Refund initiated
+- Refund completed
+- Refund overdue
+
+Support configurable notifications through email, SMS, and in-platform messaging where available.
+
+---
+
+# 18. SECURITY AND DATA PROTECTION
+
+Implement:
+
+- Secure authentication
+- Role-based access control
+- Encrypted communication
+- Secure file uploads
+- Server-side payment verification
+- Duplicate transaction prevention
+- Audit logs
+- Automatic backups
+- Data recovery
+- Session management
+- Rate limiting
+- Fraud prevention
+- Secure customer document storage
+
+Customer documents must only be accessible to authorized users.
+
+Never expose passwords, M-PESA PINs, private customer documents, or sensitive transaction information.
+
+---
+
+# 19. USER INTERFACE AND DESIGN
+
+Create a modern, classic, professional interface using QuickNet branding.
+
+The system must include:
+
+- Homepage
+- Service catalogue
+- Service price lists
+- Customer registration
+- Login page
+- Service request form
+- Payment page
+- Payment confirmation page
+- Task tracking page
+- Receipt download page
+- Refund request page
+- Refund tracking page
+- Customer dashboard
+- Staff dashboard
+- Administrator dashboard
+- POS interface
+- Inventory interface
+- Finance interface
+- Reports interface
+
+Use professional colours, bold headings, readable typography, clean navigation, and a simple customer workflow.
+
+Ensure the platform is responsive and works smoothly on:
+
+- Mobile phones
+- Tablets
+- Laptops
+- Desktop computers
+
+---
+
+# 20. FINAL DEVELOPMENT REQUIREMENTS
+
+Build the complete application with a functional backend, database, payment verification system, and administrative controls.
+
+All major buttons, forms, payment processes, downloads, reports, and dashboard features must work correctly.
+
+The completed platform must allow QuickNet Cyber Digital Services to:
+
+- Offer a full range of cyber café and digital services
+- Manage service prices and payment ranges
+- Receive customer tasks
+- Assign tasks to staff
+- Calculate working periods
+- Manage business opening hours
+- Accept M-PESA PayBill payments
+- Verify payment confirmation codes
+- Generate and download PDF receipts
+- Manage refunds with a 10% processing fee
+- Process approved refunds within 24 hours
+- Allow an additional 12 hours for refund deposits
+- Track orders and service completion
+- Manage walk-in customers
+- Print receipts
+- Manage stock and inventory
+- Record expenses
+- Calculate revenue and profit
+- Manage staff and customers
+- Generate business reports
+
+The final system must operate as a complete digital services business management platform for QuickNet Cyber Digital Services in Kenya.
+
+Build the system with reliable data storage, secure payment handling, accurate financial calculations, and a professional user experience.
